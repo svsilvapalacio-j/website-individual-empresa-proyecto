@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Supertiendas ROA</title>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Oswald:wght@700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+
+  <!-- ═══════════ NAVBAR ═══════════ -->
+  <nav>
+    <div class="nav-logo">
+      <svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="60" cy="60" r="58" fill="#1b5e20"/>
+        <path d="M14 75 A50 50 0 0 1 106 75" fill="none" stroke="#ffc107" stroke-width="10" stroke-linecap="round"/>
+        <path d="M14 75 A50 50 0 0 0 60 12" fill="none" stroke="#e53935" stroke-width="10" stroke-linecap="round"/>
+        <path d="M60 12 A50 50 0 0 1 106 75" fill="none" stroke="#4caf50" stroke-width="10" stroke-linecap="round"/>
+        <rect x="36" y="70" width="48" height="22" rx="5" fill="#f9a825"/>
+        <line x1="44" y1="70" x2="44" y2="92" stroke="#e65100" stroke-width="2"/>
+        <line x1="52" y1="70" x2="52" y2="92" stroke="#e65100" stroke-width="2"/>
+        <line x1="60" y1="70" x2="60" y2="92" stroke="#e65100" stroke-width="2"/>
+        <line x1="68" y1="70" x2="68" y2="92" stroke="#e65100" stroke-width="2"/>
+        <line x1="76" y1="70" x2="76" y2="92" stroke="#e65100" stroke-width="2"/>
+        <ellipse cx="74" cy="66" rx="12" ry="7" fill="#fdd835" transform="rotate(-20 74 66)"/>
+        <ellipse cx="66" cy="64" rx="9" ry="5" fill="#ffb74d"/>
+        <circle cx="53" cy="67" r="7" fill="#e53935"/>
+        <ellipse cx="55" cy="61" rx="3" ry="4" fill="#4caf50" transform="rotate(-20 55 61)"/>
+        <rect x="42" y="55" width="7" height="16" rx="3" fill="#66bb6a"/>
+        <rect x="44" y="51" width="4" height="5" rx="2" fill="#81c784"/>
+        <text x="60" y="110" text-anchor="middle" font-family="Arial Black" font-size="12" font-weight="900" fill="#ffc107" letter-spacing="3">ROA</text>
+        <path id="arc" d="M22 48 A42 42 0 0 1 98 48" fill="none"/>
+        <text font-family="Arial" font-size="9" font-weight="700" fill="white" letter-spacing="1">
+          <textPath href="#arc" startOffset="8%">SUPERTIENDAS</textPath>
+        </text>
+      </svg>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#inicio"><i class="fas fa-house"></i> Inicio</a></li>
+      <li><a href="#categorias"><i class="fas fa-grid-2"></i> Categorías</a></li>
+      <li><a href="#nosotros"><i class="fas fa-circle-info"></i> Nosotros</a></li>
+      <li><a href="#servicios"><i class="fas fa-bell-concierge"></i> Servicios</a></li>
+      <li><a href="#contactanos"><i class="fas fa-paper-plane"></i> Contactanos</a></li>
+    </ul>
+  </nav>
+
+  <!-- ═══════════ HERO ═══════════ -->
+  <section class="hero" id="inicio">
+    <div class="hero-content">
+      <h1><i class="fas fa-store"></i> SUPERTIENDAS ROA</h1>
+      <h2>Calidad, economía y confianza para tu hogar.</h2>
+      <p>En supermercado ROA trabajamos cada día para<br>ofrecer productos frescos y a buenos precios<br>para toda la comunidad</p>
+      <button class="btn-hero"><i class="fas fa-basket-shopping"></i> Ver productos</button>
+    </div>
+  </section>
+
+  <!-- ═══════════ CATEGORÍAS ═══════════ -->
+  <section class="categorias" id="categorias">
+    <h2 class="titulo-seccion"><i class="fas fa-tags"></i> NUESTRAS CATEGORIAS</h2>
+    <div class="cat-grid">
+
+      <div class="cat-card">
+        <div class="cat-img-wrap">
+          <img src="https://images.unsplash.com/photo-1540420773420-3366772f4999?w=400&q=80" alt="Vegetales">
+          <span class="cat-etiqueta verde"><i class="fas fa-leaf"></i> Vegetales</span>
+        </div>
+        <div class="cat-footer">
+          <button class="btn-cat verde"><i class="fas fa-eye"></i> Ver más</button>
+        </div>
+      </div>
+
+      <div class="cat-card">
+        <div class="cat-img-wrap">
+          <img src="https://images.unsplash.com/photo-1550583724-b2692b85b150?w=400&q=80" alt="Lácteos">
+          <span class="cat-etiqueta azul"><i class="fas fa-droplet"></i> Lácteos</span>
+        </div>
+        <div class="cat-footer">
+          <button class="btn-cat azul"><i class="fas fa-eye"></i> Ver más</button>
+        </div>
+      </div>
+
+      <div class="cat-card">
+        <div class="cat-img-wrap">
+          <img src="https://images.unsplash.com/photo-1629203851122-3726ecdf080e?w=400&q=80" alt="Bebidas">
+          <span class="cat-etiqueta amarillo"><i class="fas fa-bottle-water"></i> Bebidas</span>
+        </div>
+        <div class="cat-footer">
+          <button class="btn-cat amarillo"><i class="fas fa-eye"></i> Ver más</button>
+        </div>
+      </div>
+
+      <div class="cat-card">
+        <div class="cat-img-wrap">
+          <img src="https://images.unsplash.com/photo-1586201375761-83865001e31c?w=400&q=80" alt="Despensa">
+          <span class="cat-etiqueta rojo"><i class="fas fa-boxes-stacked"></i> Despensa</span>
+        </div>
+        <div class="cat-footer">
+          <button class="btn-cat rojo"><i class="fas fa-eye"></i> Ver más</button>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ═══════════ POR QUÉ NOSOTROS ═══════════ -->
+  <section class="nosotros" id="nosotros">
+    <h2 class="titulo-seccion"><i class="fas fa-circle-question"></i> ¿POR QUÉ COMPRAR CON NOSOTROS?</h2>
+    <div class="why-grid">
+
+      <div class="why-card">
+        <div class="why-img verde-bg">
+          <i class="fas fa-apple-whole"></i>
+        </div>
+        <h3><i class="fas fa-seedling"></i> Productos Frescos y Variedad</h3>
+        <p>Ofrecemos alimentos frescos y una amplia gama de productos para todos</p>
+      </div>
+
+      <div class="why-card">
+        <div class="why-img naranja-bg">
+          <i class="fas fa-award"></i>
+        </div>
+        <h3><i class="fas fa-tag"></i> Mejores Precios</h3>
+        <p>Los precios más competitivos para que ahorres en tu mercado diario</p>
+      </div>
+
+      <div class="why-card">
+        <div class="why-img amarillo-bg">
+          <i class="fas fa-headset"></i>
+        </div>
+        <h3><i class="fas fa-handshake"></i> Atención Personalizada</h3>
+        <p>Nuestro personal esta listo para ayudarte y brindarte el mejor servicio.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ═══════════ SERVICIOS ═══════════ -->
+  <section class="servicios" id="servicios">
+    <h2 class="titulo-seccion"><i class="fas fa-gears"></i> NUESTROS SERVICIOS</h2>
+    <div class="srv-grid">
+
+      <div class="srv-card">
+        <div class="hex hex-verde">
+          <i class="fas fa-motorcycle"></i>
+        </div>
+        <h3><i class="fas fa-house-chimney"></i> Domicilios</h3>
+      </div>
+
+      <div class="srv-card">
+        <div class="hex hex-amarillo">
+          <i class="fas fa-credit-card"></i>
+        </div>
+        <h3><i class="fas fa-wallet"></i> Pagos con tarjeta</h3>
+      </div>
+
+      <div class="srv-card">
+        <div class="hex hex-salmon">
+          <i class="fas fa-clock"></i>
+        </div>
+        <h3><i class="fas fa-calendar-days"></i> Horario extendido</h3>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ═══════════ CONTACTO ═══════════ -->
+  <section class="contacto" id="contactanos">
+    <div class="contacto-inner">
+
+      <div class="contacto-info">
+        <h2><i class="fas fa-address-book"></i> CONTACTANOS</h2>
+
+        <div class="c-item">
+          <div class="c-icon"><i class="fas fa-location-dot"></i></div>
+          <p><strong>Visítanos:</strong> Calle 4 # 7-52, Villeta, Cundinamarca</p>
+        </div>
+
+        <div class="c-item">
+          <div class="c-icon"><i class="fas fa-phone"></i></div>
+          <p><strong>Llámanos:</strong> 3133192301</p>
+        </div>
+
+        <div class="c-item">
+          <div class="c-icon"><i class="fas fa-clock"></i></div>
+          <p><strong>Horario:</strong> 7:30 AM- 10:00PM</p>
+        </div>
+
+        <div class="redes">
+          <a href="#" class="red facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" class="red instagram"><i class="fab fa-instagram"></i></a>
+        </div>
+      </div>
+
+      <div class="contacto-form">
+        <div class="campo">
+          <label><i class="fas fa-user"></i> Nombre</label>
+          <input type="text" placeholder="Tu nombre completo">
+        </div>
+        <div class="campo">
+          <label><i class="fas fa-envelope"></i> Correo</label>
+          <input type="email" placeholder="correo@ejemplo.com">
+        </div>
+        <div class="campo">
+          <label><i class="fas fa-comment-dots"></i> Mensaje</label>
+          <textarea rows="5" placeholder="Escribe tu mensaje aquí..."></textarea>
+        </div>
+        <button class="btn-enviar"><i class="fas fa-paper-plane"></i> Enviar</button>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ═══════════ FOOTER ═══════════ -->
+  <footer>
+    <i class="fas fa-copyright"></i> 2022 Supermercado ROA – Todos los derechos reservados.
+  </footer>
+
+</body>
+</html>
